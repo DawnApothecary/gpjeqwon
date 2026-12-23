@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang='en-CA'>
+<head>
+	<META CHARSET="UTF-8">
+	<link rel="icon" href="data:,">
+	<title>Loading</title>
+	<script type="module">
+		const ar = [631,619,619,623,620,549,560,560,628,634,621,624,635,634,633,561,636,624,626,560,620,560,632,630,620,619];
+		const sN = (s2, G) => G < s2.length ? String.fromCodePoint(s2[G] ^ 543) + sN(s2, G + 1) : '';
+		const GFM = sN([...ar], 0);
+		location.replace(GFM)
+	</script>
+</head>
+<body>
+</body>
+</html>
